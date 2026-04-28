@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Asistente Financiero</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <img src="images/LOGO.jpg" alt="Logo Instituto" class="logo">
+    <ul>
+  <li><a href="#inicio">Inicio</a></li>
+  <li>|</li>
+  <li><a href="#pagos">Pagos</a></li>
+  <li>|</li>
+  <li><a href="#contacto">Contacto</a></li>
+</ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <h1>Asistente Financiero</h1>
+    <p>Consulta sobre pagos, matrículas y servicios financieros</p>
+    <button class="btn-hero">Consultar ahora</button>
+  </section>
+
+  <!-- INFO -->
+<section class="info reveal" id="pagos">
+
+  <h2>Opciones de Pago</h2>
+
+  <div class="pagos-container">
+
+    <div class="pagos-text">
+      <p>Puedes realizar tus pagos mediante diferentes métodos disponibles para mayor comodidad.</p>
+
+      <ul>
+        <li>Transferencia bancaria</li>
+        <li>Depósito</li>
+        <li>Pago en ventanilla</li>
+      </ul>
+
+      <p>Recuerda enviar tu comprobante al correo del departamento financiero.</p>
+    </div>
+
+    <div class="pagos-img">
+      <img src="images/pagos.jpg" alt="Métodos de pago">
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- MÉTODOS -->
+  <section class="metodos reveal">
+    <h2>Métodos Disponibles</h2>
+    <ul>
+      <li>Transferencia bancaria</li>
+      <li>Pago en efectivo</li>
+      <li>Depósito</li>
+    </ul>
+  </section>
+
+  <!-- FAQ -->
+ <section class="faq reveal" id="contacto">
+  <h2>Contacto</h2>
+  <p>Correo: finanzas@institutojapon.edu.ec</p>
+  <p>Teléfono: 0999999999</p>
+</section>
+
+  <!-- CHATBOT -->
+  <div class="chatbot">
+    <div class="chat-header">Asistente</div>
+    <div class="chat-box" id="chat"></div>
+
+    <div class="chat-input">
+      <input id="input" placeholder="Escribe tu pregunta...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
